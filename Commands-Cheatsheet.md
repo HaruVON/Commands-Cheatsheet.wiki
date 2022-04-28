@@ -1,13 +1,18 @@
 # Commands-Cheatsheet
 List of commands that I often use
 
-## Get Full Path of Script
+
+## Scripting
+
+### Get Full Path of Script
 
 ```bash
 path=$(dirname "$(readlink -f "$0")")
 ```
 
-## SMB Mount
+## Mounting Drives
+
+### SMB Mount
 
 ```bash
 sudo mount -t cifs -o username=swiftd.adm //<server name>/<dir> <path to dir to mount>
