@@ -19,6 +19,15 @@
 - Jupyterlab
 - Onlyoffice
 
+### Mounting
+
+- SSHFS-Win
+  - https://github.com/winfsp/sshfs-win/releases/download/v3.5.20357/sshfs-win-3.5.20357-x64.msi
+- SSHFS-Win-Manager
+  - https://github.com/evsar3/sshfs-win-manager/releases/download/v1.3.1/sshfs-win-manager-setup-v1.3.1.exe
+- WinFSP
+  - https://github.com/billziss-gh/winfsp/releases/download/v1.10/winfsp-1.10.22006.msi
+
 ### NodeJS
 
 - NVM
