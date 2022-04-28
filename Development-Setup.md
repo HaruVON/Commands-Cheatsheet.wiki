@@ -74,3 +74,9 @@
 
 - PhoneInfoga
 - Sherlock
+
+### Commandline
+
+- gsudo
+- Powershell-core
+- zsh
