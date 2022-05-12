@@ -75,6 +75,10 @@
 - PhoneInfoga
 - Sherlock
 
+### Web Traffic
+
+- burp proxy
+
 ### Commandline
 
 - gsudo
