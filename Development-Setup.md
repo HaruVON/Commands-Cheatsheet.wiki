@@ -69,6 +69,7 @@
 ### Pentesting
 
 - Metasploit
+- Mimikatz
 
 ### Recon
 
