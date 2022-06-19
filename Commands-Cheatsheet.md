@@ -10,6 +10,11 @@ List of commands that I often use
 awk '/.*Invalid user.*/ {ip[$10] ++} END {for (i in ip) print i, ": ", ip[i]}' auth.log.1
 ```
 
+```bash
+# Loops through file for each {} I believe
+awk <option> 'BEGIN {} {} END{}' <input_file>
+```
+
 ### Get Full Path of Script
 
 ```bash
