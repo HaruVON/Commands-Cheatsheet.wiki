@@ -4,6 +4,12 @@ List of commands that I often use
 
 ## Scripting
 
+### AWK
+
+```bash
+awk '/.*Invalid user.*/ {ip[$10] ++} END {for (i in ip) print i, ": ", ip[i]}' auth.log.1
+```
+
 ### Get Full Path of Script
 
 ```bash
