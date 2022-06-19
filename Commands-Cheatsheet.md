@@ -15,6 +15,10 @@ awk '/.*Invalid user.*/ {ip[$10] ++} END {for (i in ip) print i, ": ", ip[i]}' a
 awk <option> 'BEGIN {} {} END{}' <input_file>
 ```
 
+```bash
+iptables -L -n | awk '$1=="REJECT" && $4!="0.0.0.0/0"'
+```
+
 ### Get Full Path of Script
 
 ```bash
