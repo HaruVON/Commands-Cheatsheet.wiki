@@ -123,6 +123,7 @@ grep -rnw <dir> -e 'pattern'
 find [where to start searching from] [expression determines what to find] [-options] [what to find]
 find <dir to search from> -name:option for file name 'pattern'
 find ./ -name 'example.txt'
+find . -delete -type d/f -name <name> # -delete implies depth, -type for dir or file, -name for name 
 ```
 
 ## Change ownership of files
