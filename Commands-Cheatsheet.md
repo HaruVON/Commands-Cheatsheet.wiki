@@ -123,7 +123,8 @@ grep -rnw <dir> -e 'pattern'
 find [where to start searching from] [expression determines what to find] [-options] [what to find]
 find <dir to search from> -name:option for file name 'pattern'
 find ./ -name 'example.txt'
-find . -type d/f -name <name> | xargs rm -r # type for dir/file, name for name, xargs calls rm for us since rm can't pipe
+find . -type d/f -name <name> | xargs rm -r # type for dir/file, name for name, xargs calls rm for us since rm can't pipe, xargs doesn't do spaces well
+find <search_dir> -depth -type d/f -name <name> -exec rm -rv '{}' \;
 ```
 
 ## Change ownership of files
