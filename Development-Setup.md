@@ -44,6 +44,7 @@
 - pipenv
 - pwndbg
 - pwntools
+- pprint (pretty printing dictionaries)
 
 ### Virtualization
 
@@ -89,10 +90,18 @@
 
 ## Tools
 
+### Email Services
+
+- docker-mail
+- Modoboa
+- Mailu
+
 ### Photos
 
-- 
+- Exif (Python)
+- Pillow (Python - Best)
 
 ### Video
 
+- ffmpeg
 - mkvtoolnix
