@@ -46,6 +46,10 @@
 - pwntools
 - pprint (pretty printing dictionaries)
 
+### Renaming
+
+- rename-cli
+
 ### Virtualization
 
 - Docker.io
@@ -77,18 +81,24 @@
 - PhoneInfoga
 - Sherlock
 
-### Web Traffic
+### Networking
 
 - burp proxy
+- bruteshark
+- wireshark
+
+### Password Craking
+
+- hashcat
+- johntheripper
+
+## Tools
 
 ### Commandline
 
 - gsudo
 - Powershell-core
 - zsh
-
-
-## Tools
 
 ### Email Services
 
