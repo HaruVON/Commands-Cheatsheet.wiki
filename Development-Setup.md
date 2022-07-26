@@ -115,3 +115,7 @@
 
 - ffmpeg
 - mkvtoolnix
+
+### Virtualization
+
+- Proxmox
