@@ -98,6 +98,8 @@
 
 - gsudo
 - Powershell-core
+- secure-delete
+- shred
 - zsh
 
 ### Email Services
