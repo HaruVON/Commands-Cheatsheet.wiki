@@ -50,6 +50,10 @@
 
 - rename-cli
 
+### Security
+
+- CodeSec by Contrast (Code analyzer)
+
 ### Virtualization
 
 - Docker.io
