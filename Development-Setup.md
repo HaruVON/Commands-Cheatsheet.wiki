@@ -96,6 +96,10 @@
 - hashcat
 - johntheripper
 
+### Software Defined Radio (SDR)
+
+- Dragon OS
+
 ### Social Engineering
 
 - Social Engineering Toolkit
