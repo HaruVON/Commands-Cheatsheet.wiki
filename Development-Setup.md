@@ -79,6 +79,7 @@
 
 - Metasploit
 - Mimikatz
+-Penetration Testing Framework (PTF)
 
 ### Recon
 
@@ -87,6 +88,7 @@
 
 ### Networking
 
+- aircrack-ng
 - burp proxy
 - bruteshark
 - wireshark
