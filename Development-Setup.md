@@ -96,6 +96,10 @@
 - hashcat
 - johntheripper
 
+### Social Engineering
+
+- Social Engineering Toolkit
+
 ## Tools
 
 ### Commandline
