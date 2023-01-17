@@ -63,6 +63,10 @@
 - Virtualbox
 - WSL
 
+### Windows Manager
+
+- Awesome WM
+
 ## Security
 
 ### Debugging/Reverse Engineering
