@@ -127,6 +127,14 @@ find . -type d/f -name <name> | xargs rm -r # type for dir/file, name for name, 
 find <search_dir> -depth -type d/f -name <name> -exec rm -rv '{}' \;
 ```
 
+## ClamAV
+
+Must use fdpass if file permission denied.
+
+```bash
+clamdscan -i --fdpass <directory>
+```
+
 ## Change ownership of files
 
 ```bash
