@@ -19,6 +19,14 @@ awk <option> 'BEGIN {} {} END{}' <input_file>
 iptables -L -n | awk '$1=="REJECT" && $4!="0.0.0.0/0"'
 ```
 
+### Expect
+
+Expect is a program/programming language that allows you to automate running a command and input things based on what the command outputs. It supports things like inputting passwords (usually not supported with piping and redirects), choosing what to input based on the given output (think different paths of the program tree), doing things based on exact output or regex, using environment variables: $env(<env_name>) etc.
+
+Programming language: tickle?
+
+Autoexpect is a command that allows you to automate creating an expect script based on the commands outputs and your inputs.
+
 ### Get Full Path of Script
 
 ```bash
