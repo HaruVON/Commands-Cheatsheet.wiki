@@ -10,6 +10,10 @@ List of commands that I often use
 rename 's|\s\(2022\).*\)||' Jujutsu\ Kaisen\ 19*
 ```
 
+```bash
+rename -n 's|(\[Wild Fang Project\])(.*)(.cbz)|$2 $1$3|' \[Wild\ Fang\ Project\]Grappler\ Baki\ vol\ *
+```
+
 ### AWK
 
 ```bash
