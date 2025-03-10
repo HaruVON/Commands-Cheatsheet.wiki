@@ -4,6 +4,12 @@ List of commands that I often use
 
 ## Scripting
 
+### Rename
+
+```bash
+rename 's|\s\(2022\).*\)||' Jujutsu\ Kaisen\ 19*
+```
+
 ### AWK
 
 ```bash
