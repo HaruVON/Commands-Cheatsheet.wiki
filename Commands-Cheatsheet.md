@@ -4,6 +4,31 @@ List of commands that I often use
 
 ## Scripting
 
+## Docker Issues
+
+### When I can't restart, stop, or kill a container
+
+References:
+- https://stackoverflow.com/questions/31365827/cannot-stop-or-restart-a-docker-container
+- https://stackoverflow.com/questions/20389799/using-output-of-awk-to-run-command
+
+This gets the user and pid of the process associated with the particular container and prints <<user>><<pid>>
+```bash
+ps aux | grep <<container id>> | awk '{print $1 $2}'
+```
+
+Then run:
+
+```bash
+kill -9 <<pid>>
+```
+
+Or run the following one liner
+This allows me to kill processes in the same command instead of printing
+```bash
+ps aux | grep <<container id>> | awk '{ system("kill -9 " $2) }'
+```
+
 ### Rename
 
 ```bash
